@@ -1,252 +1,147 @@
-<link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+# 🎮 Audit of Legends
 
-<img src="Ressources/Audit_Of_Legends.png" alt="Chargement de l'image" style="display: block; margin: 0 auto;">
+<p align="center">
+  <img src="Ressources/Audit_Of_Legends.png" alt="Audit of Legends">
+</p>
 
-
-</br>
-</br>
-
-[![Voir le Wiki](https://img.shields.io/badge/Voir%20le%20Wiki-brown)](Wiki.md)
-&nbsp;&nbsp;&nbsp;
-[![Voir le guide d'installation](https://img.shields.io/badge/Voir%20le%20guide%20d'installation-brown)](Install.md)
-&nbsp;&nbsp;&nbsp;
-[![Voir les fichiers d'installation](https://img.shields.io/badge/Voir%20les%20fichiers%20d'installation-brown)](Builds/)
-
-
-# ☛ Notre équipe
-
-L’équipe 🔥**Vos Gros Darons**🔥, composée de :
-
-🔸 **Antoine CHAUMET** 
-
-🔸 **Alexandre COUTON** 
-
-🔸 **Amine BELHAJ** 
-
-🔸 **Auguste DELAYE**
-
-Vous présente leur cahier des charges du projet **T4**.
+<p align="center">
+  <a href="Wiki.md"><img src="https://img.shields.io/badge/See%20the%20Wiki-brown" alt="Wiki"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="Install.md"><img src="https://img.shields.io/badge/See%20installation%20guide-brown" alt="Installation"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="Builds/"><img src="https://img.shields.io/badge/See%20installation%20files-brown" alt="Builds"></a>
+</p>
 
 ---
 
-**Vos liens pour vos évaluations :** 
+## 🎯 The challenge: 76 hours to create a serious game
 
-[![Lien etudiant 1](https://img.shields.io/badge/Lien%20pour%20BAHLOUL%20Mehdi-orange)](EvaluationsPourLesA1/Evaluation-BAHLOUL_Mehdi.md)
-&nbsp;&nbsp;&nbsp;
-[![Lien etudiant 2](https://img.shields.io/badge/Lien%20pour%20BEBEY%20BENA%20Jason%20Scott-orange)](EvaluationsPourLesA1/Evaluation-BEBEY_BENA_Jason-Scott.md)
-&nbsp;&nbsp;&nbsp;
-[![Lien etudiant 3](https://img.shields.io/badge/Lien%20pour%20DAUSSE%20Capucine-orange)](EvaluationsPourLesA1/Evaluation-DAUSSE_Capucine.md)
-&nbsp;&nbsp;&nbsp;
-[![Lien etudiant 4](https://img.shields.io/badge/Lien%20pour%20DOVYBYSCH%20Oleksii-orange)](EvaluationsPourLesA1/Evaluation-DOVYBYSCH_Oleksii.md)
-&nbsp;&nbsp;&nbsp;
-[![Lien etudiant 5](https://img.shields.io/badge/Lien%20pour%20FOUILLEUL%20Elora-orange)](EvaluationsPourLesA1/Evaluation-FOUILLEUL_Elora.md)
-&nbsp;&nbsp;&nbsp;
-[![Lien etudiant 6](https://img.shields.io/badge/Lien%20pour%20GOMES%20Abel-orange)](EvaluationsPourLesA1/Evaluation-GOMES_Abel.md)
-&nbsp;&nbsp;&nbsp;
-[![Lien etudiant 7](https://img.shields.io/badge/Lien%20pour%20LE%20Thanh%20Long-orange)](EvaluationsPourLesA1/Evaluation-LE_Thanh_Long.md)
+This project had a pretty crazy concept: create a **complete serious game about the profession of university auditor** in only **76 hours** (3 days). We not only had to learn about a profession we knew nothing about, but also design and develop a game capable of teaching something to players.
 
-> Si vous avez du mal ou ne savez simplement pas comment tester notre prototype, vous pouvez retrouver [notre guide d'installation et d'execution.](Install.md)
+We developed the game on **Unity**, which allowed us to quickly implement the gameplay mechanics and the character interaction interface.
 
-# ☛ Présentation du projet
+The game's objective is to help beginners in the audit field understand **what it's really like to conduct their first audit**. Not a boring theoretical course, but a real interactive experience that shows the concrete challenges of the profession.
 
-Ce projet a pour but de réaliser un **jeu sérieux** sur le métier **d'auditeur dans une université** afin d'aider des débutants dans ce domaine à leur donner **un avant-goût de la réalisation de leur premier audit**.
+⚠️ **Before playing**: we really recommend reading [**our wiki**](Wiki.md) to fully understand the context of the auditor profession. It will make the experience much more interesting!
 
-⚠️ **Attention** ⚠️ Il peut être intéressant pour vous de **bien comprendre le thème**. C'est pourquoi nous vous invitons à vous renseigner en lisant [**notre wiki**](Wiki.md).
+<p align="center">
+  <img src="Ressources/AuditOfLegendsPres.gif" alt="Gameplay">
+</p>
 
-</br>
+---
 
-# ☛ Audit of Legends
+## 🎓 What you learn by playing
 
-Un **jeu sérieux sur le métier d'auditeur en université** qui se focalise sur **la difficulté et les méthodes de récupération des informations auprès des audités**.
+The game focuses on three main educational objectives. We tried to make each one as concrete and immersive as possible.
 
-![Le GIF du jeu](Ressources/AuditOfLegendsPres.gif)
+### Understanding the complete audit process
 
-</br>
+An audit isn't just about asking questions and writing a report. It's a structured process in three main phases: **Preparation, Execution, and Communication**. And each phase matters.
 
-# ☛ Objectifs pédagogiques
+In the game, you'll quickly realize that poor preparation makes the execution much less effective. You need to **learn to manage your time**: how much time to dedicate to each phase? What are the priorities? Can you skip preparation to go faster? (Spoiler: no.)
 
-Nous vous proposons 3 objectifs pédagogiques différents, à vous de choisir lequel / lesquels vous intéresse(nt) le plus.
+The idea is that after a few games, you'll understand how to balance these different phases and manage your resources intelligently. You'll also understand that these phases are **interdependent**: what you do (or don't do) in one phase has direct consequences on the following ones.
 
- 🔸 Compréhension du processus de réalisation de l'audit.
+### The difficulty of gathering information
 
- 🔸 Compréhension de la difficulté de la collecte d'informations.
+This is probably the most complex and interesting aspect of the auditor profession: **obtaining reliable information from employees**. And believe us, it's far from simple.
 
- 🔸 Compréhension de l'importance de la réalisation d'un audit.
- 
-</br>
+In the game, you'll interact with different employee profiles. Some are cooperative, others suspicious. Some willingly give you information, others hide it. And even when someone gives you information, there's no guarantee it's true or useful.
 
-## ✤ Objectifs pédagogiques avancés 
+You'll have to manage several challenges:
 
-</br>
+**Dialogue isn't easy.** Some employees are reluctant to share sensitive information. They're sometimes afraid of consequences, or simply don't trust you. You need to learn to create a climate of trust.
 
-### Compréhension du processus de réalisation de l'audit
+**Information isn't always reliable.** You'll receive contradictory testimonies, biased information, sometimes even deliberate lies. It's up to you to sort truth from fiction.
 
-Il est important pour le joueur de comprendre quelles sont **les différentes étapes d'un audit**. Pour rappel, ces différentes informations se trouvent dans [le wiki](Wiki.md). Il est donc aussi important de bien faire comprendre au joueur **combien de temps est consacré à chaque section du processus** de réalisation d'un audit. Cet objectif ne se concentre donc **pas sur une partie** du processus, mais bien **sur son ensemble**.
+**Not all information is useful.** Some will drown you in unimportant details. You need to know how to identify what really matters for your audit.
 
-Comme expliqué dans le wiki, le joueur doit bien passer par les trois grandes phases suivantes : **Préparation, réalisation et enfin communication**.
+The game simulates these interactions with a **trust system**: the more an employee trusts you, the more they'll be inclined to give you quality information. But be careful, trust is earned... or lost.
 
-Le joueur devra donc apprendre à **gérer son temps efficacement** en fonction des priorités du processus d’audit. Il est important de **ne pas négliger la phase de préparation**, même si elle ne représente pas la partie la plus longue du temps global, car **une préparation insuffisante** risquerait de rendre la phase de réalisation **moins pertinente et moins efficace**.
+### The real impact of an audit
 
-Dans le cadre de ce processus, on souhaite que le joueur, après quelques parties, ait **compris l'importance de bien gérer ses ressources**, et ait déjà une idée de comment les organiser.
+An audit is useless if you just list problems without proposing solutions. This part of the game focuses on **writing the final report** and especially on **supporting the implementation of solutions**.
 
-De plus, en apprenant à équilibrer les phases d’audit et à comprendre leur interdépendance, le joueur pourra **mieux saisir la complexité et l'importance de l’audit interne**.
+You'll understand that an audit is above all a **tool for continuous improvement**. Identifying flaws is good. Proposing concrete and realistic solutions is better. And supporting their implementation is ideal.
 
-</br>
+In the game, you'll have to write a report based on the information you've collected. The audit committee will then evaluate the quality of your work. Are your conclusions correct? Are your recommendations relevant? Are they applicable?
 
-### Compréhension de la difficulté de la collecte d'informations
+The objective is to make you understand that the audit is not an end in itself, but a means to help the organization progress.
 
-L'objectif de cette partie du jeu est de faire comprendre au joueur **les défis de la collecte d'informations** dans un audit interne, en particulier lorsqu'il s'agit **d'interagir avec des employés**. Contrairement aux autres phases de l’audit, cette étape repose largement sur **les échanges humains** : le joueur doit apprendre à gérer des situations où l’information est **difficile à obtenir**, parfois **volontairement cachée ou non fiable**. Le joueur doit aussi comprendre que toutes les informations qu'il récolte ne sont **pas forcément exactes ou utiles**, ce qui complique d’autant la tâche d’audit.
+---
 
-La collecte d'informations est une étape clé de l’audit, car elle permet de comprendre le fonctionnement réel d’un processus et de détecter des anomalies ou des points d’amélioration. Cependant, elle comporte plusieurs défis liés à la nature humaine : 
+## 🕹️ How to play
 
-  1. La **difficulté du dialogue** avec les employés (Méfiance et réticence, réticence à partager des informations sensibles, obstacles à la coopération)
+The game puts you in the shoes of an auditor who has just received a new assignment from management. Here's how it unfolds:
 
-  2. Les informations ne sont **pas toujours fiables** (Informations contradictoires, biais dans les témoignages, brouillard d'informations)
+### Phase 1: The mission
 
-  3. Certaines informations ne sont **pas utiles** (Pertinence des données, sélection des sources d'information)
+You receive an email from management assigning you an audit topic. You're directly connected to the hierarchy, which gives you certain authority, but also responsibilities.
 
-Dans ce contexte, le joueur devra interagir avec les employés, en particulier dans des **entretiens et des discussions informelles**.
+Once the topic is accepted, you spend about 2 months learning about the domain (in the game, we summarize the essential points you need to know to conduct your interviews effectively).
 
-Le jeu peut également contextualiser cette phase en montrant que l’audit ne se résume pas à la collecte d’informations brutes, mais qu’il s'agit également d’une phase de discernement. En parallèle, le joueur pourra voir **qu'une bonne collecte d’informations** permet de **mieux identifier les risques**, les anomalies ou les défaillances dans le processus audité. 
+### Phase 2: The interactions
 
-Malgré ce contexte, il faudra tout de même bien insister sur cette partie d'échanges si vous choisissez cet objectif.
+This is the heart of the game. You're free to meet the employees you want, when you want. Each employee has their personality, their level of knowledge about the subject, and their level of trust in you.
 
-Grâce à cet objectif, le joueur apprendra à **gérer la complexité** de cette phase et à **affiner ses compétences** en matière de **communication**, d’**analyse critique**, et de **prise de décision** dans un environnement complexe et parfois hostile.
+When you meet someone, you discuss with them. If they know relevant information AND they trust you enough, they'll share it with you. The higher the trust level, the more willing they'll be to help you. The higher their knowledge level, the more useful their information will be.
 
-</br>
+There are different employee profiles: some are naturally collaborative, others are suspicious or even hostile. **The order in which you meet them matters**. Talking with the right people first can open doors... or close them.
 
-### Compréhension de l'importance de la réalisation d'un audit
+You can write your report whenever you want, but be careful: if you rush without enough reliable information, your report will be incomplete or inaccurate.
 
-L'objectif de cet exercice est de faire comprendre au joueur **l'impact réel** d'un audit interne et **son importance** dans **l’amélioration des processus d’une organisation**. L'objectif se concentrera principalement sur **la rédaction du rapport d’audit** et **l'accompagnement dans les solutions proposées** pour résoudre les problèmes détectés. Le joueur devra saisir que l’audit **ne se limite pas à un simple état des lieux**, mais qu’il a **des conséquences directes** sur la gestion de l'organisation, en particulier dans l’identification de solutions concrètes pour améliorer les processus audités.
+### Phase 3: The final report
 
-Un audit interne a pour vocation de détecter des anomalies et des dysfonctionnements au sein des processus, mais son véritable enjeu est de **proposer des solutions** qui permettent à l'organisation de **s'améliorer**. L’audit ne se limite pas à un simple rapport sur les failles existantes, mais doit aussi **viser l'amélioration continue et la résolution de problèmes**.
+When you feel you have enough information, you write your report. The audit committee will then evaluate it and give you feedback on the quality of your work.
 
-Avec cet objectif, le joueur n'est **pas forcément contraint à réaliser** un audit complet mais surtout à se concentrer sur **la rédaction / l'analyse d'un rapport final et des recommandations qui en découlent**.
-Il devra par la suite utiliser ce rapport pour **amener plus facilement les solutions aux audités**.
+Your score depends on the **accuracy of the information** you've collected and the **relevance of your conclusions**. If you believed lies or neglected important aspects, it will show in the evaluation.
 
-Le joueur devra également comprendre que l’audit n'est **pas une fin en soi**, mais un **moyen d’apporter des solutions pratiques** pour améliorer les processus de l’organisation.
+---
 
-Pour mieux comprendre cet objectif, on peut imaginer le scénario suivant : 
+## 🎮 Game features
 
-1. **Rédaction interactive du rapport**
+⚠️ **Important note**: Not all features described below are necessarily implemented in the current prototype. The prototype is designed as a development base that you can improve or rebuild.
 
-Le joueur sera invité à rédiger un rapport d’audit en choisissant parmi différentes options de recommandations. Le jeu pourrait fournir des feedbacks en fonction des choix du joueur pour lui indiquer si les recommandations sont adaptées, réalistes, et si elles résolvent réellement les problèmes identifiés.
+### What you can do
 
-2. **Scénarios de mise en œuvre des solutions**
+- Choose between different audit topics
+- Interact with audited persons whenever you want
+- Meet multiple people with different behaviors (collaborative, suspicious, hostile...)
+- Decide the order of interactions yourself
+- Produce a report based only on the information you've discovered
 
-Une fois les recommandations formulées, le joueur pourrait se retrouver dans des scénarios où il doit aider à la mise en œuvre de ces solutions. Il pourrait être confronté à des choix concernant le suivi des actions, l’accompagnement des équipes ou la mesure des résultats, ce qui lui permettrait de comprendre les défis pratiques liés à l’application des solutions proposées.
+### Game logic
 
-3. **Suivi et évaluation des résultats**
+- Each interaction produces different reactions depending on the employee's profile
+- Not all information is true (some employees lie or are mistaken)
+- An information verification system is present
+- You're limited in time/actions to simulate the time pressure of a real audit
+- A trust system influences the audited persons' responses
 
-Des évaluations en temps réel permettent au joueur de voir l'impact de ses recommandations. Par exemple, des indicateurs de performance pourraient être présentés, montrant si les solutions ont amélioré les processus ou si des ajustements supplémentaires sont nécessaires.
+### Interface
 
-À travers cet objectif, le joueur apprendra à **identifier des failles**, formuler des **recommandations pratiques**, et surtout à **suivre leur mise en œuvre** pour garantir que l’audit a bien **un impact positif** sur l’organisation.
+- A smooth interaction system with the audited persons
+- A final display that evaluates the quality of your work
+- A trust indicator for each audited person (more or less visible depending on your choices)
 
-</br>
+---
 
-# ☛ Description des fonctionnalités
+## 🛠️ Development constraints and freedom
 
-🔴 IMPORTANT❗🔴 : Toutes les fonctionnalités qui sont décrites dans les parties suivantes n'ont pas forcément été implémentées dans le prototype. Le prototype a été conçu pour vous donner une idée d'une potentielle base de développement. À vous de l'améliorer ou de construire une nouvelle base au cours du T3. 
+The client gives you free rein on the technology used and on the aspects of the game you want to develop. Whether you prefer a 2D, 3D, text-based game or other, it's up to you to decide.
 
-</br>
+**The only real constraint**: the game must give a realistic overview of the profession to beginners. Not too simplified, otherwise it loses its educational value. That's why we took the time to properly document the profession in [the wiki](Wiki.md).
 
-## ✤ Actions du joueur
+**An important recommendation**: it would be interesting to create randomly generated scenarios rather than a fixed scenario. That way, players can play multiple times on the same theme and really learn the mechanics, instead of just memorizing the "right answers" of a unique scenario.
 
-Nous souhaiterions que le joueur puisse au moins : 
+---
 
-   🔸 Avoir le choix entre différents sujets d'audit
+## 📜 The team
 
-   🔸 Interagir avec les personnes auditées
+This project was created in 76 hours by:
+- Amine Belhaj
+- Alexandre Couton
+- Antoine Chaumet
+- Auguste Dalaye
 
-   🔸 Interagir avec plusieurs personnes, qui possèdent des comportements différents à l'égard de l'auditeur
-
-   🔸 Choisir avec qui il interagit lorsqu'il le souhaite
-
-   🔸 Produire un rapport uniquement à partir des informations qu'il aura découvertes
-
-</br>
-
-## ✤ Logique de jeu
-
-Dans la logique du jeu, il faudrait que :
-
-   🔸 Les différentes interactions produisent des comportements différents
-
-   🔸 Les informations reçues ne soient pas toutes vraies
-
-   🔸 Une mécanique de vérification d'informations soit présente
-
-   🔸 Le joueur ait un moyen d'être limité en termes d'actions / de temps pour représenter le temps qui passe, afin de bien faire comprendre au joueur qu'il n'a pas toute la vie pour faire un seul audit 
-
-   🔸 Un système de confiance entre l'auditeur et les audités soit mis en place et que cette confiance influe sur les réponses de ces derniers 
-
-</br>
-
-## ✤ Interface
-
-L'interface doit au moins pouvoir présenter :
-
-   🔸 Un système d'interaction avec les audités
-
-   🔸 Un affichage final qui indique si le joueur a fait du bon travail ou non
-
-   🔸 Un moyen de connaître la confiance que lui accordent les audités (qu'il soit facilement visible ou non)
-
-
-## ✤ Notre scénario
-
-Afin de vous aider à plus facilement comprendre comment intégrer la plupart des fonctionnalités, nous vous proposons une version rédigée du déroulement du jeu dont nous avons réalisé le prototype.
-
-Il est important de retenir que nous nous sommes concentrés sur **l'objectif pédagogique de la compréhension de la difficulté des échanges**.
-
-**Étape 1** :
-
-Le joueur vient de recevoir un mail de la direction qui lui indique qu’il doit commencer un nouvel audit.  
-Ce mail fait comprendre au joueur qu'il est directement relié à la direction de l'établissement.
-
-Un sujet d'audit est donné au joueur.
-
-Une fois le sujet accepté, le joueur est informé qu'en tant qu'auditeur, il va passer à peu près 2 mois à se renseigner sur le domaine de l'audit.  
-Dans notre cas, nous avons transmis de manière brève les points importants que le joueur doit connaître pour faire attention aux bonnes choses lors de ses interviews.
-
-**Étape 2** :
-
-Le joueur a la possibilité de rencontrer l'employé qu'il veut, quand il veut. Il a également la possibilité de rédiger un rapport lorsqu'il le souhaite.  
-Lorsque le joueur rencontre un employé, il discute avec lui. Si l'employé connaît des informations sur le sujet et qu'il est assez confiant avec l'auditeur, il peut lui donner des informations.  
-Plus le niveau de confiance est élevé, plus l'employé souhaiterait donner des informations.  
-Plus le niveau de connaissance est élevé, plus l'employé sera en capacité de donner des informations.
-
-Il y a différents profils d’employés qui sont plus ou moins collaboratifs. Le choix de l'ordre des interactions est important.
-
-**Étape 3** : 
-
-Lorsque le joueur le souhaite, il écrit le rapport, en fonction des informations qu’il a récupérées auprès des employés, et en fonction de la véracité des informations, le comité d'audit informera l'auditeur sur la satisfaction qu'ils ont vis-à-vis du rapport produit.
-
-</br>
-
-# ☛ Contraintes de développement
-
-Au niveau de la contrainte de développement, le client vous laisse libre par rapport à la technologie utilisée, et sur quels points vous voulez appuyer votre jeu. 
-
-En revanche, il est intéressant de garder en tête que le client souhaite ce jeu dans le but de donner une première approche à des débutants dans le domaine.  
-Il faut donc penser à ne pas faire un jeu trop simplifié. C'est la raison pour laquelle nous avons détaillé au mieux le métier d'auditeur dans [le wiki](Wiki.md).
-
-Une seule contrainte qui peut être intéressante à en déduire est qu'il peut être plus favorable de créer des scénarios générés aléatoirement, afin de permettre aux joueurs de réaliser plusieurs audits sur un même thème dans le but de les aider à mieux comprendre, plutôt que de les faire retenir quels choix sont les meilleurs dans un scénario donné. 
-
-</br>
-
-# ☛ Fonctionnalités supplémentaires optionnelles
-
-Nous avons également pensé à d'autres ajouts qui pourraient vous intéresser : 
-
-  🔸 Ajouter un système d'actions de tests sur certains scénarios (par exemple, engager une équipe de cybersécurité pour qu'elle fasse un test de faille dans le cas d'un audit)
-
-  🔸 Si le système de tests est mis en place, ajouter un système de budget maximum pour limiter le nombre d'actions de tests que le joueur peut faire
-
-  🔸 Ajouter un système de création de rapport plus poussé, où le joueur doit lui-même indiquer quelles informations il veut mettre dans quels blocs du rapport (par exemple, choix d'un groupe d'informations parmi plusieurs)
-
-  🔸 Pour permettre un apprentissage plus direct et plus progressif, le joueur pourrait recevoir un feedback après chaque étape majeure du processus de réalisation de l'audit
-    
-  🔸 Le joueur pourrait également être confronté à des situations stressantes où des employés refusent de collaborer ou sont particulièrement méfiants. Il devra gérer la situation émotionnellement et apprendre à naviguer dans des dialogues difficiles.
-
-  🔸 Ajouter une musique de fond et des bruitages sur l’interface utilisateur, par exemple un son lorsque le joueur survole un bouton ou effectue une action spécifique.
+Project developed as part of a game jam on creating serious games, in April 2025.
